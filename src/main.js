@@ -275,7 +275,7 @@ function renderTopbar(){
     <button class="ghost-btn" id="btn-my-appts">Meus agendamentos</button>
   </div>
   <div class="hours-strip">SEG – SÁB · 09:00 ÀS 19:00 · COM ${SHOP.barber.toUpperCase()}</div>
-  <div class="address-strip"><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(SHOP.address)}" target="_blank" rel="noopener">📍 ${SHOP.address}</a></div>
+  <div class="address-strip"><a href="https://maps.app.goo.gl/tDjJZKNTVHDEBDYi8" target="_blank" rel="noopener">📍 ${SHOP.address}</a></div>
   `;
 }
 
