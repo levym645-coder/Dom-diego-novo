@@ -5,14 +5,13 @@ import { getFirestore, doc, getDoc, setDoc, onSnapshot, runTransaction } from 'f
 /* ============ FIREBASE ============ */
 /* PREENCHA com a configuração do SEU projeto Firebase (Console > Configurações do projeto > Seus apps > SDK setup). */
 const firebaseConfig = {
-  apiKey: "COLE_AQUI",
-  authDomain: "COLE_AQUI.firebaseapp.com",
-  projectId: "COLE_AQUI",
-  storageBucket: "COLE_AQUI.appspot.com",
-  messagingSenderId: "COLE_AQUI",
-  appId: "COLE_AQUI"
+  apiKey: "AIzaSyD2GsF0QMHf8Z7tIv08EbAFphj0DHXaDz4",
+  authDomain: "dom-diego-novo.firebaseapp.com",
+  projectId: "dom-diego-novo",
+  storageBucket: "dom-diego-novo.firebasestorage.app",
+  messagingSenderId: "726702410774",
+  appId: "1:726702410774:web:b3876820d87dfce5d53937"
 };
-
 const firebaseApp = initializeApp(firebaseConfig);
 const db = getFirestore(firebaseApp);
 const SHOP_DOC = doc(db, 'domdiego', 'data');
